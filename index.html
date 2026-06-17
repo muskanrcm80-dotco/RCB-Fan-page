@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Challengers Bengaluru</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(180px, 1fr));
+      grid-auto-rows: minmax(160px, auto);
+      gap: 10px;
+      align-items: stretch;
+    }
+    .photo-placeholder {
+      overflow: hidden;
+      min-height: 160px;
+      border-radius: 12px;
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .photo-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+     /* PLAYER CARD */
+    #playerCard {
+      display: none;
+      max-width: 480px;
+      margin: 24px auto 0;
+      border: 2px solid #cc0000;
+      border-radius: 6px;
+      padding: 20px;
+      background: #0d0d0d;
+    }
+
+    /* flex row — image left, details right */
+    .card-inner {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    /* LEFT — image box */
+    .card-img {
+      flex-shrink: 0;
+      width: 160px;
+      height: 180px;
+      border: 2px solid #cc0000;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #1a1a1a;
+    }
+    .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* RIGHT — details */
+    .card-info h2 {
+      color: #FFD700;
+      font-size: 1.1rem;
+      margin-bottom: 3px;
+    }
+    .card-info .role {
+      color: #ff9999;
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+    }
+    .card-info p {
+      font-size: 0.85rem;
+      color: #ddd;
+      margin-bottom: 5px;
+    }
+    .card-info p span {
+      color: #FFD700;
+      font-weight: bold;
+    }
+    
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/2a/Royal_Challengers_Bangalore_Logo.svg/200px-Royal_Challengers_Bangalore_Logo.svg.png"
+       alt="RCB Logo" onerror="this.style.display='none'"/>
+  <h1>Royal Challengers Bengaluru</h1>
+  <p>Play Bold &nbsp;|&nbsp; IPL 2026</p>
+</div>
+
+<!-- GALLERY -->
+<section class="photos">
+  <div class="sec-title">Gallery</div>
+  <div class="photo-grid">
+    <div class="photo-placeholder"><img src="WhatsApp Image 2026-06-16 at 9.41.08 PM (1).jpeg" alt="RCB Logo" onerror="this.style.display='none'"/></div>
+    <div class="photo-placeholder"><img src="WhatsApp Image 2026-06-16 at 9.41.08 PM.jpeg" alt="RCB Logo" onerror="this.style.display='none'"/></div>
+    <div class="photo-placeholder"><img src="WhatsApp Image 2026-06-16 at 9.41.09 PM (1).jpeg" alt="RCB Logo" onerror="this.style.display='none'"/></div>
+    <div class="photo-placeholder"><img src="WhatsApp Image 2026-06-16 at 9.41.09 PM (2).jpeg" alt="RCB Logo" onerror="this.style.display='none'"/></div>
+    <div class="photo-placeholder"><img src="WhatsApp Image 2026-06-16 at 9.41.09 PM (3).jpeg" alt="RCB Logo" onerror="this.style.display='none'"/></div>
+    <div class="photo-placeholder"><img src="WhatsApp Image 2026-06-16 at 9.41.09 PM.jpeg" alt="RCB Logo" onerror="this.style.display='none'"/></div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news">
+  <div class="sec-title">Latest News</div>
+  <div class="news-list">
+    <div class="news-item">
+      <div class="date">May 2026</div>
+      <h3>RCB enter IPL 2026 Playoffs!</h3>
+      <p>Royal Challengers Bengaluru secure their spot in the top four with a dominant win in their final league game.</p>
+    </div>
+    <div class="news-item">
+      <div class="date">April 2026</div>
+      <h3>Virat Kohli scores century vs Mumbai Indians</h3>
+      <p>King Kohli was at his brilliant best as he smashed a century in a thrilling chase at Wankhede Stadium.</p>
+    </div>
+    <div class="news-item">
+      <div class="date">April 2026</div>
+      <h3>Phil Salt joins RCB as overseas impact player</h3>
+      <p>England wicket-keeper Phil Salt has been signed as an impact player for the 2026 season.</p>
+    </div>
+    <div class="news-item">
+      <div class="date">March 2026</div>
+      <h3>RCB announce 2026 squad ahead of season opener</h3>
+      <p>Royal Challengers Bengaluru revealed a balanced squad of 25 players for IPL 2026.</p>
+    </div>
+    <div class="news-item">
+      <div class="date">March 2026</div>
+      <h3>Chinnaswamy gets a roaring welcome for home opener</h3>
+      <p>M. Chinnaswamy Stadium was packed to capacity as RCB fans came out in full force.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLAYERS -->
+<section class="players" id="playerSection">
+  <div class="sec-title">Player Profiles — 2026 Squad</div>
+  <div class="player-list">
+    <a href="#playerCard" onclick="showPlayer('virat')">Virat Kohli</a>
+    <a href="#playerCard" onclick="showPlayer('rajat')">Rajat Patidar</a>
+    <a href="#playerCard" onclick="showPlayer('faf')">Faf du Plessis</a>
+    <a href="#playerCard" onclick="showPlayer('phil')">Finn Allen</a>
+    <a href="#playerCard" onclick="showPlayer('glenn')">Glenn Maxwell</a>
+    <a href="#playerCard" onclick="showPlayer('dinesh')">Dinesh Karthik</a>
+    <a href="#playerCard" onclick="showPlayer('mahipal')">Mahipal Lomror</a>
+    <a href="#playerCard" onclick="showPlayer('suyash')">Anuj Rawat</a>
+    <a href="#playerCard" onclick="showPlayer('mohammad')">Mohammed Siraj</a>
+    <a href="#playerCard" onclick="showPlayer('josh')">Josh Hazlewood</a>
+    <a href="#playerCard" onclick="showPlayer('reece')">David Willy</a>
+    <a href="#playerCard" onclick="showPlayer('wanindu')">Wanindu Hasaranga</a>
+    <a href="#playerCard" onclick="showPlayer('karn')">Karn Sharma</a>
+    <a href="#playerCard" onclick="showPlayer('yash')">Jason Behrendorff</a>
+    <a href="#playerCard" onclick="showPlayer('swapnil')">Akash Deep</a>
+  </div>
+
+  <!-- Player Card -->
+
+  <div id="playerCard">
+    <div class="card-inner">
+      <!-- LEFT : image -->
+      <div class="card-img">
+        <img id="pImg" src="" alt="Player Photo" />
+      </div>
+
+      <!-- RIGHT : details -->
+      <div class="card-info">
+        <h2 id="pName"></h2>
+        <div class="role" id="pRole"></div>
+        <p><span>Country : </span><span id="pCountry"></span></p>
+        <p><span>Age : </span><span id="pAge"></span></p>
+        <p><span>Batting : </span><span id="pBat"></span></p>
+        <p><span>Bowling : </span><span id="pBowl"></span></p>
+        <p><span>IPL Runs : </span><span id="pRuns"></span></p>
+        <p><span>IPL Wickets : </span><span id="pWickets"></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAN ZONE -->
+<section class="fan">
+  <div class="sec-title">Fan Zone</div>
+  <div class="fan-content">
+    <p>Share your love for RCB! Write your favourite memory below.</p>
+    <input type="text" placeholder="Your name" id="fanName" />
+    <textarea placeholder="Your favourite RCB moment..."></textarea>
+    <button type="button">Share</button>
+    <p id="fanMsg"></p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Royal Challengers Bengaluru Fan Page | Play Bold
+</footer>
+
+<script>
+  var players = {
+    virat:    { name:"Virat Kohli",         role:"Batter / Captain",       country:"India",      age:37, bat:"Right-hand", bowl:"Right-arm Medium",    runs:"8000+", wickets:"4"    ,  img:"Players/Virat.jpeg" },
+    rajat:    { name:"Rajat Patidar",       role:"Batter",                 country:"India",      age:30, bat:"Right-hand", bowl:"Right-arm Off-break", runs:"1200+", wickets:"0"    ,  img:"Players/Rajat.jpeg" },
+    faf:      { name:"Faf du Plessis",      role:"Batter / Opener",        country:"S. Africa",  age:41, bat:"Right-hand", bowl:"Right-arm Medium",    runs:"3500+", wickets:"0"    ,  img:"Players/Faf.jpeg" },
+    phil:     { name:"Finn Allen",           role:"WK-Batter / Opener",     country:"England",    age:27, bat:"Right-hand", bowl:"N/A",                 runs:"900+",  wickets:"0"    ,  img:"Players/Finn.jpeg" },
+    glenn:    { name:"Glenn Maxwell",       role:"All-rounder",            country:"Australia",  age:35, bat:"Right-hand", bowl:"Off-break",           runs:"2800+", wickets:"30+"  ,  img:"Players/Glenn.jpeg" },
+    dinesh:   { name:"Dinesh Karthik",      role:"WK-Batter / Finisher",   country:"India",      age:39, bat:"Right-hand", bowl:"N/A",                 runs:"4500+", wickets:"0"    ,  img:"Players/Dinesh.jpeg" },
+    mahipal:  { name:"Mahipal Lomror",      role:"All-rounder",            country:"India",      age:25, bat:"Left-hand",  bowl:"Left-arm Spin",       runs:"600+",  wickets:"10+"  ,  img:"Players/Mahipal.jpeg" },
+    suyash:   { name:"Anuj Rawat", role:"Batter",                 country:"India",      age:26, bat:"Right-hand", bowl:"Right-arm Medium",    runs:"400+",  wickets:"0"    ,  img:"Players/Anuj.jpeg" },
+    mohammad: { name:"Mohammed Siraj",      role:"Bowler",                 country:"India",      age:30, bat:"Right-hand", bowl:"Right-arm Fast",      runs:"100+",  wickets :"100+" ,  img :"Players/Mohammad.jpeg" },
+    josh:     { name:"Josh Hazlewood",      role:"Bowler",                 country:"Australia",  age:33, bat:"Right-hand", bowl:"Right-arm Fast",      runs:"50+",   wickets:"80+"  ,  img:"Players/Josh.jpeg" },
+    reece:    { name:"David Willy",        role:"Bowler",                 country:"England",    age:30, bat:"Left-hand",  bowl:"Left-arm Fast",       runs:"20+",   wickets:"40+"  ,  img:"Players/David.jpeg" },
+    wanindu:  { name:"Wanindu Hasaranga",   role:"Bowling All-rounder",    country:"Sri Lanka",  age:26, bat:"Right-hand", bowl:"Leg-break",           runs:"400+",  wickets:"90+"  ,  img:"Players/Wanindu.jpeg" },
+    karn:     { name:"Karn Sharma",         role:"Bowler",                 country:"India",      age:35, bat:"Right-hand", bowl:"Leg-break",           runs:"100+",  wickets:"90+"  ,  img:"Players/Karn.jpeg" },
+    yash:     { name:"Jason Behrendorff",          role:"Bowler",                 country:"India",      age:26, bat:"Left-hand",  bowl:"Left-arm Fast",       runs:"30+",   wickets:"35+"  ,  img:"Players/Jason.jpeg" },
+    swapnil:  { name:"Akash Deep",       role:"Bowling All-rounder",    country:"India",      age:30, bat:"Left-hand",  bowl:"Left-arm Spin",       runs:"200+",  wickets:"25+"  ,  img:"Players/Akash.jpeg" }
+  };
+
+  function showPlayer(id) {
+    var p = players[id];
+    if (!p) return;
+
+    document.getElementById('pName').textContent    = p.name;
+    document.getElementById('pRole').textContent    = p.role;
+    document.getElementById('pCountry').textContent = p.country;
+    document.getElementById('pAge').textContent     = p.age;
+    document.getElementById('pBat').textContent     = p.bat;
+    document.getElementById('pBowl').textContent    = p.bowl;
+    document.getElementById('pRuns').textContent    = p.runs;
+    document.getElementById('pWickets').textContent = p.wickets;
+    document.getElementById('pImg').src = p.img;
+    document.getElementById('pImg').alt = p.name;
+
+    var card = document.getElementById('playerCard');
+    card.style.display = 'block';
+  };
+</script>
+
+</body>
+</html>
+
+

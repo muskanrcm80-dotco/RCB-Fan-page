@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #7a0000, #cc0000);
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.hero img {
+    width: 100px;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    color: #FFD700;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 0.95rem;
+    color: #ffdddd;
+    margin-top: 8px;
+}
+
+/* SECTION TITLE */
+.sec-title {
+    text-align: center;
+    font-size: 1.4rem;
+    color: #FFD700;
+    padding: 34px 20px 14px;
+    border-bottom: 2px solid #cc0000;
+    margin-bottom: 24px;
+}
+
+/* GALLERY */
+.photos {
+    background: #000;
+    padding-bottom: 40px;
+}
+
+.photo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 20px;
+}
+
+.photo-placeholder {
+    width: 270px;
+    height: 170px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cc6666;
+    font-size: 0.82rem;
+    text-align: center;
+}
+
+/* NEWS */
+.news {
+    background: #000;
+    padding-bottom: 40px;
+}
+
+.news-list {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.news-item {
+    border-left: 4px solid #cc0000;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    background: #0d0d0d;
+}
+
+.news-item .date {
+    font-size: 0.75rem;
+    color: #FFD700;
+    margin-bottom: 4px;
+}
+
+.news-item h3 {
+    font-size: 0.95rem;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.news-item p {
+    font-size: 0.82rem;
+    color: #cc9999;
+}
+
+/* PLAYERS */
+.players {
+    background: #000;
+    padding-bottom: 50px;
+}
+
+.player-list {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.player-list a {
+    color: #FFD700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border: 1px solid #cc0000;
+    padding: 7px 14px;
+    border-radius: 4px;
+}
+
+.player-list a:hover {
+    background: #cc0000;
+    color: #fff;
+}
+
+/* FAN ZONE */
+.fan {
+    background: #000;
+    padding-bottom: 60px;
+}
+
+.fan-content {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.fan-content p {
+    color: #cc9999;
+    font-size: 0.9rem;
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.fan-content input,
+.fan-content textarea {
+    width: 100%;
+    padding: 9px 12px;
+    background: #0d0d0d;
+    border: 1px solid #cc0000;
+    color: #fff;
+    font-size: 0.88rem;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+    border-radius: 4px;
+}
+
+.fan-content textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+.fan-content button {
+    background: #cc0000;
+    color: #fff;
+    border: none;
+    padding: 9px 24px;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.fan-content button:hover {
+    background: #990000;
+}
+
+#fanMsg {
+    color: #FFD700;
+    margin-top: 10px;
+    display: none;
+    font-size: 0.9rem;
+}
+
+/* FOOTER */
+footer {
+    background: #cc0000;
+    text-align: center;
+    padding: 16px;
+    color: #fff;
+    font-size: 0.82rem;
+}
